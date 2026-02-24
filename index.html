@@ -2,8 +2,10 @@
 <html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Investment Club - Membership Dashboard">
+    <meta name="theme-color" content="#212529">
     <title>Membership Dashboard</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -84,10 +86,11 @@
     </div>
 
     <!-- Membership Cards with smooth collapse -->
-    <div class="card shadow-sm mb-3 fade-in" style="animation-delay: 0.5s;">
+    <div class="card shadow-sm mb-3 fade-in" style="animation-delay: 0.5s;" id="membershipCards">
         <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center"
              data-bs-toggle="collapse"
              data-bs-target="#foundation"
+             data-bs-parent="#membershipCards"
              style="cursor:pointer;">
             <span><i class="bi bi-award me-2"></i>FOUNDATION MEMBERSHIP</span>
             <i class="bi bi-chevron-down transition-icon"></i>
@@ -104,6 +107,7 @@
         <div class="card-header bg-secondary text-white d-flex justify-content-between align-items-center"
              data-bs-toggle="collapse"
              data-bs-target="#economy"
+             data-bs-parent="#membershipCards"
              style="cursor:pointer;">
             <span><i class="bi bi-currency-exchange me-2"></i>ECONOMY MEMBERSHIP</span>
             <i class="bi bi-chevron-down transition-icon"></i>
