@@ -1,0 +1,158 @@
+/* Base Styles */
+body {
+    background-color: #f5f5f5;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Styles */
+[data-bs-theme="dark"] body {
+    background-color: #1a1a2e;
+}
+
+[data-bs-theme="dark"] .card {
+    background-color: #16213e;
+    border-color: #0f3460;
+    color: #eaeaea;
+}
+
+[data-bs-theme="dark"] .profile-card {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: white;
+}
+
+[data-bs-theme="dark"] .membership-body {
+    background-color: #0f3460;
+    color: #eaeaea;
+}
+
+[data-bs-theme="dark"] .form-control {
+    background-color: #1a1a2e;
+    border-color: #0f3460;
+    color: #eaeaea;
+}
+
+[data-bs-theme="dark"] .form-control:focus {
+    background-color: #16213e;
+    color: #eaeaea;
+}
+
+[data-bs-theme="dark"] .navbar {
+    background: linear-gradient(135deg, #0f3460 0%, #1a1a2e 100%) !important;
+}
+
+[data-bs-theme="dark"] .btn-close {
+    filter: invert(1);
+}
+
+/* Profile Card */
+.profile-card {
+    background: linear-gradient(135deg, #2f2f2f 0%, #1a1a2e 100%);
+    color: white;
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Stat Cards with smooth hover animations */
+.stat-card {
+    border-radius: 12px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card h4 {
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Membership Cards */
+.membership-body {
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+}
+
+.card-header {
+    transition: all 0.3s ease;
+}
+
+.card-header:hover {
+    filter: brightness(1.1);
+}
+
+/* Collapse Icon Transition */
+.transition-icon {
+    transition: transform 0.3s ease;
+}
+
+[data-bs-toggle="collapse"][aria-expanded="true"] .transition-icon {
+    transform: rotate(180deg);
+}
+
+/* Fade-in Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading Spinner */
+#pageLoader {
+    transition: opacity 0.5s ease;
+}
+
+#pageLoader.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Button hover effects */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Theme Toggle Button */
+#themeToggle {
+    transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+    transform: rotate(15deg);
+}
+
+/* Modal animations */
+.modal.fade .modal-dialog {
+    transition: transform 0.3s ease-out;
+}
+
+.modal.show .modal-dialog {
+    transform: translate(0, 0);
+}
+
+/* Counter animation */
+.counter {
+    font-variant-numeric: tabular-nums;
+}
