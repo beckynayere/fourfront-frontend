@@ -18,4 +18,4 @@
 2. Open index.html in browser
 
 ## 🔗 Live Demo
-(Add GitHub Pages link here)
+(https://beckynayere.github.io/fourfront-frontend/)
